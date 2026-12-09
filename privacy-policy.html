@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — RaagTaal</title>
+  <style>
+    :root {
+      --bg: #FAF6F0;
+      --surface: #FFFFFF;
+      --ink: #1F1714;
+      --muted: #5C4F47;
+      --accent: #B45309;
+      --border: #E7DED3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.68;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 8px 24px rgba(31, 23, 20, 0.05);
+    }
+    .crumb {
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    .crumb a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    h1 { margin: 0 0 6px; font-size: 30px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 19px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li { color: #2D2420; font-size: 15px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .callout {
+      background: #FCF9F5;
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card">
+      <div class="crumb"><a href="./index.html">← RaagTaal Home</a></div>
+      <h1>Privacy Policy for RaagTaal</h1>
+      <p class="meta">
+        Effective Date: December 9, 2026 &nbsp;·&nbsp; Package: <code>com.aistudio.taallab.vkrxmw</code>
+      </p>
+
+      <p>
+        This Privacy Policy explains how <strong>RaagTaal</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;the app&rdquo;) collects, uses, and protects information when you use the RaagTaal Android application.
+      </p>
+
+      <div class="callout">
+        <strong>Offline-First Practice:</strong> Core Tabla and Tanpura features work completely without creating an account or signing in. You only share personal account details if you optionally choose to sign in with Google inside Settings.
+      </div>
+
+      <h2>1. Information We Collect</h2>
+      <ul>
+        <li>
+          <strong>Optional Account Information (Google Sign-In &amp; Firebase Authentication):</strong> If you choose to sign in via Settings, we receive your Google account email address, verification status, and a unique Firebase User ID (UID) to identify your account and check access permissions.
+        </li>
+        <li>
+          <strong>Cloud Access Records (Google Cloud Firestore):</strong> For allowlisted preview users, Cloud Firestore stores your normalized email address, active access status, feature-flag settings, and timestamps required to manage access security.
+        </li>
+        <li>
+          <strong>Usage &amp; Diagnostic Data (Firebase Analytics):</strong> We use Google Analytics for Firebase to understand aggregate app usage (such as screen views, selected instruments, and session stability) and improve performance. RaagTaal does not display third-party ads and does not sell personal information.
+        </li>
+        <li>
+          <strong>On-Device Storage Only:</strong> Tempo (BPM), tuning (Sur), volume mix balances, display preferences, and custom Taal definitions are stored locally on your device using Android DataStore and local SQLite (Room) storage.
+        </li>
+      </ul>
+
+      <h2>2. Permissions Used by the App</h2>
+      <ul>
+        <li>
+          <strong>Foreground Service (Media Playback) &amp; Notifications:</strong> Used strictly to keep Tabla and Tanpura audio playing smoothly in the background or when your screen turns off, with a persistent media notification control.
+        </li>
+        <li>
+          <strong>Internet Access:</strong> Used for optional Google Sign-In, Firebase Authentication, Cloud Firestore feature access checks, Firebase Analytics, and Google Play in-app updates.
+        </li>
+        <li>
+          <strong>Camera (Optional, Feature-Gated):</strong> Declared for visual notation scanning in gated preview modes and is not accessed unless you explicitly launch a scan action.
+        </li>
+      </ul>
+
+      <h2>3. How We Use Information &amp; Data Security</h2>
+      <ul>
+        <li>To authenticate optional Google Sign-In sessions and enforce access security rules.</li>
+        <li>To diagnose crashes, measure feature reliability, and improve audio timing and usability.</li>
+        <li>All network communication with Google and Firebase services is encrypted in transit using HTTPS / TLS.</li>
+        <li>We do not sell, rent, or trade your personal data to advertisers or data brokers.</li>
+      </ul>
+
+      <h2>4. Third-Party Services</h2>
+      <p>RaagTaal relies on the following Google services, each governed by Google&rsquo;s privacy policies:</p>
+      <ul>
+        <li>Google Play Services &amp; Google Sign-In (Credential Manager)</li>
+        <li>Firebase Authentication, Cloud Firestore, and Google Analytics for Firebase</li>
+      </ul>
+
+      <h2>5. Data Retention &amp; Account Deletion</h2>
+      <p>
+        We retain your optional authentication record only for as long as your account remains active. You can permanently delete your RaagTaal account and associated cloud access record at any time:
+      </p>
+      <ul>
+        <li><strong>In the App:</strong> Go to <em>Settings → Account → Delete Account</em>.</li>
+        <li><strong>By Web / Email:</strong> Visit our <a href="./delete-account.html">Account &amp; Data Deletion page</a> or email <a href="mailto:samir.shah.b@gmail.com">samir.shah.b@gmail.com</a>.</li>
+      </ul>
+
+      <h2>6. Children&rsquo;s Privacy</h2>
+      <p>
+        RaagTaal is designed for a general audience aged 13 and older and is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information via optional Google Sign-In, please contact us so we can delete it promptly.
+      </p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy as RaagTaal evolves. Any changes will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>
+        For privacy questions or data deletion requests, contact:<br />
+        <strong>Samir Shah</strong><br />
+        Email: <a href="mailto:samir.shah.b@gmail.com">samir.shah.b@gmail.com</a>
+      </p>
+    </article>
+  </main>
+</body>
+</html>
